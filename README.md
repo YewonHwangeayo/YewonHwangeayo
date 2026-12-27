@@ -1,19 +1,104 @@
 
+```markdown
+<!-- Header -->
 ![header](https://capsule-render.vercel.app/api?type=wave&color=0:667eea,100:764ba2&height=250&section=header&text=Yewon%20Hwang&fontSize=60&fontColor=ffffff&fontAlignY=40&desc=Backend%20Developer%20%7C%20Cloud%20and%20DevOps&descSize=18&descAlignY=60&animation=fadeIn)
 
+<!-- Introduction -->
+<h2 align="center">👋 Hi, I'm Yewon!</h2>
 
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="center">
+  Backend Developer interested in Cloud Infrastructure and DevOps.
+  <br/>
+  I enjoy building reliable services and exploring scalable systems.
 </p>
-- 📫 yewon303@naver.com
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+<p align="center">
+  ☁️ Cloud &nbsp; | &nbsp; ⚙️ Infrastructure &nbsp; | &nbsp; 🚀 Backend
+</p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=yewonhwangeayo&show_icons=true&locale=en&layout=compact" alt="yewonhwangeayo" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=yewonhwangeayo&" alt="yewonhwangeayo" /></p>
+<!-- About Me -->
+<h3 align="center">🌱 About Me</h3>
+
+<p align="center">
+  💻 Interested in Backend Development and Cloud Engineering<br/>
+  ☁️ Exploring AWS, Docker, and CI/CD pipelines<br/>
+  🔍 Learning about scalable infrastructure and system architecture<br/>
+  🤖 Interested in AI Agents and automation
+</p>
+
+---
+
+<!-- Tech Stack -->
+<h3 align="center">🛠️ Tech Stack</h3>
+
+<h4 align="center">Backend</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,python,kotlin" />
+</p>
+
+<h4 align="center">Cloud & Infrastructure</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,docker,linux,githubactions" />
+</p>
+
+<h4 align="center">Database</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
+</p>
+
+<h4 align="center">Tools</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio" />
+</p>
+
+---
+
+<!-- Currently Learning -->
+<h3 align="center">📚 Currently Learning</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Cloud_Infrastructure-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DevOps-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AI_Agents-412991?style=flat-square&logo=openai&logoColor=white"/>
+</p>
+
+---
+
+<!-- GitHub Stats -->
+<h3 align="center">📊 GitHub Stats</h3>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yewonhwangeayo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yewonhwangeayo&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yewonhwangeayo&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+<!-- Contact -->
+<h3 align="center">📫 Connect With Me</h3>
+
+<p align="center">
+  <a href="mailto:yewon303@naver.com">
+    <img src="https://img.shields.io/badge/Email-03C75A?style=for-the-badge&logo=naver&logoColor=white"/>
+  </a>
+  <a href="https://github.com/yewonhwangeayo">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+<!-- Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=100&section=footer"/>
+</p>
+```
+
 
 
 <!--
