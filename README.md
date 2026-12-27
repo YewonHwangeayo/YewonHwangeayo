@@ -1,5 +1,6 @@
 
-![header](https://capsule-render.vercel.app/api?type=wave&color=0:667eea,100:764ba2&height=250&section=header&text=Yewon%20Hwang&fontSize=60&fontColor=ffffff&fontAlignY=40&desc=Backend%20Developer%20%7C%20Cloud%20%26%20DevOps&descSize=18&descAlignY=60&animation=fadeIn)
+![header](https://capsule-render.vercel.app/api?type=wave&color=0:667eea,100:764ba2&height=250&section=header&text=Yewon%20Hwang&fontSize=60&fontColor=ffffff&fontAlignY=40&desc=Backend%20Developer%20%7C%20Cloud%20and%20DevOps&descSize=18&descAlignY=60&animation=fadeIn)
+
 
 <h3 align="center">A backend engineer</h3>
 
